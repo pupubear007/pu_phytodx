@@ -1,0 +1,39 @@
+class_id,host,condition,agent,plantdoc,plantvillage
+apple_scab,apple,scab,fungus,Apple Scab Leaf,Apple___Apple_scab
+apple_black_rot,apple,black rot,fungus,,Apple___Black_rot
+apple_rust,apple,cedar apple rust,fungus,Apple rust leaf,Apple___Cedar_apple_rust
+apple_healthy,apple,healthy,healthy,Apple leaf,Apple___healthy
+blueberry_healthy,blueberry,healthy,healthy,Blueberry leaf,Blueberry___healthy
+cherry_powdery_mildew,cherry,powdery mildew,fungus,,Cherry_(including_sour)___Powdery_mildew
+cherry_healthy,cherry,healthy,healthy,Cherry leaf,Cherry_(including_sour)___healthy
+corn_gray_leaf_spot,corn,gray leaf spot,fungus,Corn Gray leaf spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot
+corn_rust,corn,common rust,fungus,Corn rust leaf,Corn_(maize)___Common_rust_
+corn_leaf_blight,corn,northern leaf blight,fungus,Corn leaf blight,Corn_(maize)___Northern_Leaf_Blight
+corn_healthy,corn,healthy,healthy,,Corn_(maize)___healthy
+grape_black_rot,grape,black rot,fungus,grape leaf black rot,Grape___Black_rot
+grape_esca,grape,esca (black measles),fungus,,Grape___Esca_(Black_Measles)
+grape_leaf_blight,grape,Isariopsis leaf spot,fungus,,Grape___Leaf_blight_(Isariopsis_Leaf_Spot)
+grape_healthy,grape,healthy,healthy,grape leaf,Grape___healthy
+orange_greening,orange,huanglongbing (citrus greening),bacterium,,Orange___Haunglongbing_(Citrus_greening)
+peach_bacterial_spot,peach,bacterial spot,bacterium,,Peach___Bacterial_spot
+peach_healthy,peach,healthy,healthy,Peach leaf,Peach___healthy
+pepper_bacterial_spot,bell pepper,bacterial spot,bacterium,Bell_pepper leaf spot,"Pepper,_bell___Bacterial_spot"
+pepper_healthy,bell pepper,healthy,healthy,Bell_pepper leaf,"Pepper,_bell___healthy"
+potato_early_blight,potato,early blight,fungus,Potato leaf early blight,Potato___Early_blight
+potato_late_blight,potato,late blight,oomycete,Potato leaf late blight,Potato___Late_blight
+potato_healthy,potato,healthy,healthy,,Potato___healthy
+raspberry_healthy,raspberry,healthy,healthy,Raspberry leaf,Raspberry___healthy
+soybean_healthy,soybean,healthy,healthy,Soyabean leaf,Soybean___healthy
+squash_powdery_mildew,squash,powdery mildew,fungus,Squash Powdery mildew leaf,Squash___Powdery_mildew
+strawberry_leaf_scorch,strawberry,leaf scorch,fungus,,Strawberry___Leaf_scorch
+strawberry_healthy,strawberry,healthy,healthy,Strawberry leaf,Strawberry___healthy
+tomato_bacterial_spot,tomato,bacterial spot,bacterium,Tomato leaf bacterial spot,Tomato___Bacterial_spot
+tomato_early_blight,tomato,early blight,fungus,Tomato Early blight leaf,Tomato___Early_blight
+tomato_late_blight,tomato,late blight,oomycete,Tomato leaf late blight,Tomato___Late_blight
+tomato_leaf_mold,tomato,leaf mold,fungus,Tomato mold leaf,Tomato___Leaf_Mold
+tomato_septoria,tomato,Septoria leaf spot,fungus,Tomato Septoria leaf spot,Tomato___Septoria_leaf_spot
+tomato_spider_mites,tomato,two-spotted spider mite,mite,Tomato two spotted spider mites leaf,Tomato___Spider_mites Two-spotted_spider_mite
+tomato_target_spot,tomato,target spot,fungus,,Tomato___Target_Spot
+tomato_yellow_leaf_curl,tomato,yellow leaf curl virus,virus,Tomato leaf yellow virus,Tomato___Tomato_Yellow_Leaf_Curl_Virus
+tomato_mosaic,tomato,mosaic virus,virus,Tomato leaf mosaic virus,Tomato___Tomato_mosaic_virus
+tomato_healthy,tomato,healthy,healthy,Tomato leaf,Tomato___healthy

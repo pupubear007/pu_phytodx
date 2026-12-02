@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.DS_Store
+# downloaded datasets, model weights, cached embeddings, results and logs stay on your machine
+data/
+model/
+cache/
+results/
+log/
+_to_delete/

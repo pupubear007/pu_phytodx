@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "phytodx"
+version = "0.1.0"
+description = "pu_phytodx: plant disease diagnosis from images, benchmarked on public datasets with frozen foundation models"
+readme = "README.md"
+requires-python = ">=3.10"   # tools/setup.sh uses Python 3.14
+dependencies = ["numpy", "Pillow>=10", "scikit-learn>=1.4"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+# the foundation models (not needed for the colour-histogram baseline or the tests)
+models = ["torch", "transformers>=4.57", "sentence-transformers[image]>=5", "open_clip_torch", "huggingface_hub"]
+
+[project.scripts]
+phytodx = "phytodx.cli:run"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+phytodx = ["classes.csv"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
